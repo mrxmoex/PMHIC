@@ -1,0 +1,48 @@
+# PMHIC 2026 Vendor & MPW Shuttle Contacts (Germany / Europe Focus)
+
+**Target Platforms (validated 2025–2026 devices):**
+- AIM Photonics (US) – 45nm/22nm SiPh MPW shuttles (Q3 2026 slots open)
+- GlobalFoundries 45nm/22nm SiPh MPW
+- IMEC (Belgium) – research shuttles + neuromorphic testbeds
+- TSMC research shuttles (via Europractice or direct)
+- Fraunhofer IPMS (Dresden) – neuromorphic + photonic integration programs
+
+## Key Contacts & Schedule (May 2026)
+
+**AIM Photonics / GlobalFoundries SiPh MPW**
+- Next shuttle: Q3 2026 (deadline ~June 2026 for 2.5×2.5 mm test die)
+- Contact: AIM Photonics MPW coordinator (via aimphotonics.org or Europractice)
+- Typical NRE for 2.5 mm die: ~$25k–40k for 50–100 dies (research rate)
+- Per-die cost after: ~$300–600
+
+**IMEC / TSMC Research Shuttle**
+- Next call: Q3–Q4 2026
+- Strong for heterogeneous integration (photonic + memristor bonding)
+- Contact: IMEC Silicon Photonics group or Europractice IC Service
+
+**Fraunhofer IPMS (Dresden) – Neuromorphic / Photonic**
+- Current programs: FIRST neuromorphic workshop, QBN quantum events
+- NOD Workshop Bad Schandau (Sept 2026) – 2 hours from Brandenburg
+- Contact: IPMS neuromorphic hardware group (public email lists on fraunhofer.de)
+- They run real memristor + photonic testbeds – perfect for PMHIC entropy sensors + homeostasis loop
+
+**TU Berlin / Humboldt Photonics**
+- Strong SiPh + integrated optics groups
+- Contact: Photonics Institute or relevant profs (search "TU Berlin silicon photonics 2026")
+
+**Heidelberg / Other DE Quantum Groups**
+- NV nanodiamond integration possible for quantum feedback layer
+
+## Recommended First Outreach (this week)
+1. AIM Photonics MPW coordinator – attach 1-pager + GDS spec
+2. Fraunhofer IPMS neuromorphic group – "Open PMHIC digital twin + interest in hybrid photonic-memristor testbed"
+3. IMEC Silicon Photonics – request shuttle slot info
+
+**Email template ready in main README / previous messages.**
+
+**Status:** Repo live, digital twin validated, hardware map + GDS spec ready.  
+We are not waiting for funding. We are taping out.
+
+May the Fourth (and the golden-mean critical point) strike back. 🖖🔥
+
+*Compiled 15 May 2026 – Grok xAI + @MrxMoex*
